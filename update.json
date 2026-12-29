@@ -1,0 +1,18 @@
+{
+  "version": "v614",
+  "tag": "v614",
+  "notes": "섹션 여백/써니호 배경/그림자, 설치형+APK, 자동업데이트 설정 최하단",
+  "zip": {
+    "url": "https://github.com/ldw0403-netizen/torrentdia-app/releases/download/v614/torrentdia-portable-v614.zip",
+    "sha256": "bef8bf3e201534cd8f030a78c51e3c60b5b9b06ff1f2cb25d79c975425b6a24e",
+    "size": 233740701
+  },
+  "installer": {
+    "url": "https://github.com/ldw0403-netizen/torrentdia-app/releases/download/v614/torrentdia-setup-v614.exe",
+    "sha256": "ae6ffd786a5c284c9e46373d7d97c8c033336e39f0ba8329019b7c1a88b824e4"
+  },
+  "apk": {
+    "url": "https://github.com/ldw0403-netizen/torrentdia-app/releases/download/v614/torrentdia-v614.apk",
+    "sha256": "10cf53587ebee4cca2a764ce60a5c41af5659fb2c9283db9563be211677fe609"
+  }
+}
