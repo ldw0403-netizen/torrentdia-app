@@ -31,6 +31,8 @@ GitHub [Releases](https://github.com/ldw0403-netizen/torrentdia-app/releases)에
 
 ## 릴리즈 이력
 
+- [v616](docs/releases/v616.md) — APK 설치 수정(resources.arsc 무압축), Windows 설치형/포터블 + Android APK + app.asar
+
 - [v614](docs/releases/v614.md) — 섹션 여백 통일, 써니호 전화면 배경, 그림자 침범 축소, Windows 설치형 + Android APK, 자동업데이트 설정 최하단
 - [v486 (4.8.6)](docs/releases/v486.md) — 정식 기준 릴리즈 (Windows 포터블 / Android APK / macOS DMG)
 
